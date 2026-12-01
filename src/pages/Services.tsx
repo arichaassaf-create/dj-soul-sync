@@ -38,6 +38,8 @@ const services = [
       "ציוד מותאם לגודל האירוע",
       "גמישות מלאה בסגנון",
     ],
+    ctaLink: "/small-events",
+    ctaText: "עוד על אירועים קטנים",
   },
   {
     id: "corporate",
@@ -53,6 +55,8 @@ const services = [
       "אפשרות להגברת נאומים",
       "ציוד מקצועי ודיסקרטי",
     ],
+    ctaLink: "/corporate-events",
+    ctaText: "עוד על אירועי חברה",
   },
   {
     id: "consulting",

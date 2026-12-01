@@ -70,7 +70,7 @@ const services: EnService[] = [
       "Sound for speeches available",
       "Professional, discreet equipment",
     ],
-    cta: { text: "Check availability", href: EN_WHATSAPP },
+    cta: { text: "More on corporate events", to: "/en/corporate-event-dj" },
   },
   {
     id: "consulting",

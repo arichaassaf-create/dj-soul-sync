@@ -230,7 +230,8 @@ export default function WeddingDJ() {
               ))}
             </div>
             <p className="text-sm text-muted-foreground mt-6">
-              המדריך המלא: <Link to="/blog/chuppah-music-guide" className="text-primary hover:underline">מוזיקה לחופה, איך בוחרים שירים</Link>.
+              המדריך המלא: <Link to="/chuppah-songs" className="text-primary hover:underline">כל רשימות השירים לחופה</Link>, וגם{" "}
+              <Link to="/blog/chuppah-music-guide" className="text-primary hover:underline">מוזיקה לחופה, איך בוחרים שירים</Link>.
             </p>
           </section>
 

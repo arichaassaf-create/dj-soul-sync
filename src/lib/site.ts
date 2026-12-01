@@ -100,7 +100,7 @@ export function entityGraph() {
       "@type": "Person",
       "@id": PERSON_ID,
       name: ENTITY.personName,
-      alternateName: [ENTITY.personNameEn, ENTITY.name, ENTITY.nameEn],
+      alternateName: [ENTITY.personNameEn, ENTITY.name, ENTITY.nameEn, "די ג'יי אסף אריכא", "דיג'יי אסף אריכא"],
       jobTitle: "DJ לחתונות ואירועים",
       url: `${SITE_URL}/about`,
       image: ENTITY.image,

@@ -146,6 +146,8 @@ export default function EnUsWedding() {
           <section aria-labelledby="israel">
             <h2 id="israel" className="text-3xl md:text-4xl font-heading font-bold mb-4">Thinking of getting married in Israel?</h2>
             <p className="text-muted-foreground leading-relaxed">
+              Getting married in Los Angeles?{" "}
+              <Link to="/en/israeli-dj-los-angeles" className="text-primary hover:underline">An Israeli DJ in LA</Link>.
               Many couples who live in the US choose a wedding in Israel instead.{" "}
               <Link to="/en/destination-wedding-dj-israel" className="text-primary hover:underline">
                 See how planning a wedding DJ in Israel from abroad works

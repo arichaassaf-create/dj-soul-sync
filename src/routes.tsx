@@ -17,6 +17,13 @@ import WhatsAppRedirect from "./pages/WhatsAppRedirect";
 import GiftSuccess from "./pages/GiftSuccess";
 import IsraelisAbroad from "./pages/IsraelisAbroad";
 import EnIndex from "./pages/en/EnIndex";
+import ChuppahSongs from "./pages/ChuppahSongs";
+import CorporateEvents from "./pages/CorporateEvents";
+import SmallEvents from "./pages/SmallEvents";
+import DjHerzliyaSharon from "./pages/DjHerzliyaSharon";
+import EnChuppahSongs from "./pages/en/EnChuppahSongs";
+import EnCorporateEvents from "./pages/en/EnCorporateEvents";
+import EnLosAngeles from "./pages/en/EnLosAngeles";
 import EnUsCouples from "./pages/en/EnUsCouples";
 import EnServices from "./pages/en/EnServices";
 import EnBlog from "./pages/en/EnBlog";
@@ -42,6 +49,13 @@ export const routes: AppRoute[] = [
   { path: "/", element: <Index />, sitemap: true, priority: 1.0 },
   { path: "/wedding-dj", element: <WeddingDJ />, sitemap: true, priority: 0.9 },
   { path: "/reviews", element: <Reviews />, sitemap: true, priority: 0.8 },
+  { path: "/chuppah-songs", element: <ChuppahSongs />, sitemap: true, priority: 0.8 },
+  { path: "/corporate-events", element: <CorporateEvents />, sitemap: true, priority: 0.7 },
+  { path: "/small-events", element: <SmallEvents />, sitemap: true, priority: 0.7 },
+  { path: "/dj-herzliya-sharon", element: <DjHerzliyaSharon />, sitemap: true, priority: 0.7 },
+  { path: "/en/chuppah-songs", element: <EnChuppahSongs />, sitemap: true, priority: 0.7 },
+  { path: "/en/corporate-event-dj", element: <EnCorporateEvents />, sitemap: true, priority: 0.7 },
+  { path: "/en/israeli-dj-los-angeles", element: <EnLosAngeles />, sitemap: true, priority: 0.7 },
   { path: "/israelis-abroad", element: <IsraelisAbroad />, sitemap: true, priority: 0.7 },
   { path: "/en", element: <EnIndex />, sitemap: true, priority: 0.9 },
   { path: "/en/us-couples", element: <EnUsCouples />, sitemap: true, priority: 0.8 },
