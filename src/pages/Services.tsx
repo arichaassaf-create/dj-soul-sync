@@ -38,6 +38,8 @@ const services = [
       "ציוד מותאם לגודל האירוע",
       "גמישות מלאה בסגנון",
     ],
+    ctaLink: "/small-events",
+    ctaText: "עוד על אירועים קטנים",
   },
   {
     id: "corporate",
@@ -53,6 +55,8 @@ const services = [
       "אפשרות להגברת נאומים",
       "ציוד מקצועי ודיסקרטי",
     ],
+    ctaLink: "/corporate-events",
+    ctaText: "עוד על אירועי חברה",
   },
   {
     id: "consulting",
@@ -97,8 +101,8 @@ const servicesSchema = {
     {
       "@type": "Service",
       "position": 1,
-      "name": "DJ לחתונות במרכז ובשרון",
-      "description": "שירותי דיג'יי מקצועיים לחתונות באזור המרכז והשרון. מקבלת פנים ועד ריקוד אחרון.",
+      "name": "DJ לחתונות",
+      "description": "שירותי דיג'יי מקצועיים לחתונות בכל הארץ. מקבלת פנים ועד ריקוד אחרון.",
       "provider": { "@id": "https://dj-assaf-aricha.com/#business" },
       "areaServed": ["מרכז", "שרון", "מודיעין", "רחובות", "הרצליה", "רמת השרון"]
     },
@@ -130,8 +134,8 @@ export default function Services() {
   return (
     <Layout>
       <SEO
-        title="שירותי DJ לחתונות ומסיבות | מרכז, רמת השרון, הרצליה, הוד השרון"
-        description="שירותי DJ מקצועיים לחתונות ומסיבות באזור המרכז והשרון: מודיעין, רחובות, רמת השרון, הרצליה, הוד השרון ומושבי השפלה. תקליטן מנוסה עם התאמה אישית."
+        title="שירותי DJ לחתונות, מסיבות ואירועי חברה"
+        description="שירותי DJ מקצועיים לחתונות, מסיבות ואירועי חברה בכל הארץ. תקליטן מנוסה מכרמי יוסף, עם פגישת מוזיקה אישית והתאמה לקהל שלכם."
         canonicalUrl="/services"
         alternates={[
           { hrefLang: "he", path: "/services" },
