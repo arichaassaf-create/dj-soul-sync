@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import { ContentPage } from "@/components/ContentPage";
 import { reviewById } from "@/data/reviews";
-import { SITE_URL, ids } from "@/lib/site";
+import { SITE_URL, WEDDING_PRICE, ids } from "@/lib/site";
 
 const UPDATED = "2026-12-13";
 const link = "text-primary hover:underline";
@@ -72,7 +72,7 @@ export default function WeddingDjCenter() {
         {
           id: "price",
           title: "כמה עולה תקליטן לחתונה במרכז",
-          paragraphs: ["המחיר נקבע לפי החתונה עצמה. אלה הדברים שמשפיעים עליו:"],
+          paragraphs: [`המחיר שלי לחתונה הוא בדרך כלל ${WEDDING_PRICE.label}. אלה הדברים שקובעים איפה בטווח תהיו:`],
           bullets: [
             "אורך האירוע, ועד איזו שעה ממשיכים",
             "ציוד: האם יש במקום מערכת הגברה, או שצריך להביא",
@@ -131,6 +131,12 @@ export default function WeddingDjCenter() {
           areaServed: ["אזור המרכז", "תל אביב", "מודיעין", "רחובות", "נס ציונה", "מזכרת בתיה", "כרמי יוסף", "מושבי השפלה"].map(
             (name) => ({ "@type": "Place", name }),
           ),
+          offers: {
+            "@type": "AggregateOffer",
+            priceCurrency: "ILS",
+            lowPrice: WEDDING_PRICE.low,
+            highPrice: WEDDING_PRICE.high,
+          },
           url: `${SITE_URL}/wedding-dj-center`,
         },
       ]}

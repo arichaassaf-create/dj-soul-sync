@@ -13,7 +13,7 @@ import { MessageCircle, Phone, CheckCircle2 } from "lucide-react";
 import { weddingFaq, faqSchema } from "@/data/faq";
 import { reviewById, coupleVsCrowdQuote, REVIEW_SOURCE_URL } from "@/data/reviews";
 import { chuppahEntranceSongs, glassBreakingSongs, slowDanceSongs } from "@/data/weddingSongs";
-import { SITE_URL, ids, ENTITY, REVIEW_SOURCES, WHATSAPP_URL } from "@/lib/site";
+import { SITE_URL, ids, ENTITY, WEDDING_PRICE, WHATSAPP_URL } from "@/lib/site";
 
 const UPDATED = "2026-12-13";
 const UPDATED_LABEL = "דצמבר 2026";
@@ -63,6 +63,12 @@ export default function WeddingDJ() {
     description:
       "שירות DJ לחתונות הכולל פגישת היכרות, פגישת מוזיקה ובניית פלייליסט אישי, ניהול המוזיקה מהחופה ועד השיר האחרון, וציוד הגברה מקצועי.",
     provider: { "@id": ids.business },
+    offers: {
+      "@type": "AggregateOffer",
+      priceCurrency: "ILS",
+      lowPrice: WEDDING_PRICE.low,
+      highPrice: WEDDING_PRICE.high,
+    },
     areaServed: ENTITY.areaServed.map((name) => ({ "@type": "Place", name })),
     url,
   };

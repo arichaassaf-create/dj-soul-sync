@@ -61,6 +61,9 @@ export const ENTITY = {
   ],
 };
 
+/** Wedding price range in ILS, given by Assaf on 2026-12-13. Weddings in Israel only, not travel abroad. */
+export const WEDDING_PRICE = { low: 5000, high: 9000, label: "5,000 עד 9,000 ₪" };
+
 export const WHATSAPP_URL = "https://wa.me/972505567078";
 
 // Public review platforms. Numbers must match the source at the time of writing.
