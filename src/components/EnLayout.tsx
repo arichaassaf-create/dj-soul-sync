@@ -39,6 +39,13 @@ const nav = [
   { href: "/en/wedding-form", label: "Questionnaire" },
 ];
 
+// Footer only: the top bar has no room for more items.
+const footerExtra = [
+  { href: "/en/israeli-dj-los-angeles", label: "Wedding DJ in Los Angeles" },
+  { href: "/en/chuppah-songs", label: "Chuppah songs" },
+  { href: "/en/corporate-event-dj", label: "Corporate events in Israel" },
+];
+
 function EnHeader() {
   const [open, setOpen] = useState(false);
   const { pathname } = useLocation();
@@ -116,7 +123,7 @@ function EnFooter() {
         <nav aria-label="Footer">
           <p className="font-heading font-bold text-primary mb-3">Pages</p>
           <ul className="space-y-2 text-sm">
-            {nav.map((l) => (
+            {[...nav, ...footerExtra].map((l) => (
               <li key={l.href}>
                 <Link to={l.href} className="text-muted-foreground hover:text-primary">
                   {l.label}

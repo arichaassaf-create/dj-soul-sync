@@ -24,6 +24,8 @@ const services = [
       "ציוד הגברה מקצועי",
       "תאורה דקורטיבית (אופציונלי)",
     ],
+    ctaLink: "/wedding-dj",
+    ctaText: "עוד על DJ לחתונה",
   },
   {
     id: "private",

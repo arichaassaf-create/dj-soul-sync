@@ -142,8 +142,8 @@ export function entityGraph() {
         name: "שירותי DJ",
         itemListElement: [
           { "@type": "Offer", itemOffered: { "@type": "Service", name: "DJ לחתונה", url: `${SITE_URL}/wedding-dj` } },
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "DJ למסיבות פרטיות", url: `${SITE_URL}/services#private` } },
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "DJ לאירועי חברה", url: `${SITE_URL}/services#corporate` } },
+          { "@type": "Offer", itemOffered: { "@type": "Service", name: "DJ למסיבות פרטיות", url: `${SITE_URL}/small-events` } },
+          { "@type": "Offer", itemOffered: { "@type": "Service", name: "DJ לאירועי חברה", url: `${SITE_URL}/corporate-events` } },
           { "@type": "Offer", itemOffered: { "@type": "Service", name: "סדנת DJ פרטית", url: `${SITE_URL}/workshop` } },
         ],
       },

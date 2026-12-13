@@ -6,6 +6,7 @@ import { Calendar } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { blogPosts } from "@/data/blogPosts";
 
+import { relatedHe } from "@/data/relatedLinks";
 import { heroImages, sectionImages } from "@/data/blogImages";
 
 export default function BlogPost() {
@@ -25,7 +26,7 @@ export default function BlogPost() {
     headline: post.title,
     description: post.excerpt,
     datePublished: post.date,
-    dateModified: post.date,
+    dateModified: post.updated ?? post.date,
     author: { "@id": ids.person },
     publisher: { "@id": ids.business },
     mainEntityOfPage: { "@id": `${postUrl}#webpage` },
@@ -35,7 +36,7 @@ export default function BlogPost() {
   return (
     <Layout>
       <SEO
-        title={`${post.title} | בלוג`}
+        title={post.title}
         description={post.excerpt}
         canonicalUrl={`/blog/${post.slug}`}
         alternates={[
@@ -44,7 +45,7 @@ export default function BlogPost() {
         ]}
         article
         publishedTime={post.date}
-        modifiedTime={post.date}
+        modifiedTime={post.updated ?? post.date}
         breadcrumbs={[{ name: "בלוג", path: "/blog" }, { name: post.title, path: `/blog/${post.slug}` }]}
         schema={[blogPostSchema]}
       />
@@ -137,6 +138,17 @@ export default function BlogPost() {
               </div>
             )}
           </div>
+
+          {relatedHe[post.slug] && (
+            <nav aria-label="המשך קריאה" className="max-w-3xl mt-12">
+              <h2 className="text-xl font-heading font-bold mb-4">להמשך קריאה</h2>
+              <ul className="space-y-2">
+                {relatedHe[post.slug].map((l) => (
+                  <li key={l.path}><Link to={l.path} className="text-primary hover:underline">{l.label}</Link></li>
+                ))}
+              </ul>
+            </nav>
+          )}
 
           <div className="max-w-3xl mt-16 pt-8 border-t border-border">
             <Button variant="hero" asChild>

@@ -3,29 +3,32 @@ import { ContentPage, SongColumns } from "@/components/ContentPage";
 import { reviewById } from "@/data/reviews";
 import { chuppahEntranceSongs, glassBreakingSongs, slowDanceSongs } from "@/data/weddingSongs";
 
-const UPDATED = "2026-12-01";
+const UPDATED = "2026-12-13";
 
 // Israeli songs first, then international.
 const isHebrew = (s: { title: string }) => /[֐-׿]/.test(s.title);
 const hebFirst = <T extends { title: string }>(list: T[]) => [...list.filter(isHebrew), ...list.filter((s) => !isHebrew(s))];
+
+const hebrew = chuppahEntranceSongs.filter(isHebrew);
+const foreign = chuppahEntranceSongs.filter((s) => !isHebrew(s));
 
 export default function ChuppahSongs() {
   return (
     <ContentPage
       lang="he"
       path="/chuppah-songs"
-      seoTitle="שירים לחופה: כניסה, שבירת כוס וסלואו | DJ אסף אריכא"
-      description="רשימת שירים לחופה שזוגות בוחרים: שירי כניסה מרגשים, שירים לשבירת הכוס וסלואו, ומה מנגנים אחרי החופה. עם טיפים מ-DJ אסף אריכא לבחירת השיר הנכון."
+      seoTitle={`שירי כניסה לחופה: ${chuppahEntranceSongs.length} שירים לבחירה | DJ אסף אריכא`}
+      description={`${chuppahEntranceSongs.length} שירי כניסה לחופה, בעברית ובלועזית, ועוד שירים לשבירת הכוס ולסלואו. איך בוחרים, מה מתאים לכניסת אחים והורים, וטיפים מ-DJ אסף אריכא.`}
       breadcrumbs={[{ name: "שירים לחופה", path: "/chuppah-songs" }]}
       alternates={[
         { hrefLang: "he", path: "/chuppah-songs" },
         { hrefLang: "en", path: "/en/chuppah-songs" },
       ]}
-      h1={<><span className="text-gradient-gold">שירים לחופה</span>: כניסה, שבירת הכוס וסלואו</>}
-      headline="שירים לחופה: כניסה, שבירת הכוס וסלואו"
+      h1={<><span className="text-gradient-gold">שירי כניסה לחופה</span>, שבירת כוס וסלואו</>}
+      headline="שירי כניסה לחופה, שבירת כוס וסלואו"
       updated={UPDATED}
       intro={[
-        "שלושת השירים של החופה הם הרגעים שהכי הרבה אורחים מצלמים וזוכרים: השיר שאתם נכנסים אליו, השיר ששובר את הכוס ופותח את החגיגה, והסלואו שלכם. כאן ריכזתי את השירים שזוגות בוחרים הכי הרבה בכל אחד מהרגעים, ואיך לבחור ביניהם.",
+        "שלושת השירים של החופה הם הרגעים שהכי הרבה אורחים מצלמים וזוכרים: השיר שאתם נכנסים אליו, השיר ששובר את הכוס ופותח את החגיגה, והסלואו שלכם. כאן ריכזתי את רשימות השירים לחופה שאני מציע לזוגות, ואיך לבחור מתוכן.",
         <>
           רוצים לשמוע אותם? ב<Link to="/wedding-form" className="text-primary hover:underline">שאלון המוזיקה לחתונה</Link> אפשר
           לבחור מכל הרשימות ולהאזין לכל שיר ביוטיוב.
@@ -34,14 +37,14 @@ export default function ChuppahSongs() {
       sections={[
         {
           id: "lists",
-          title: "השירים שזוגות בוחרים הכי הרבה",
-          paragraphs: ["הרשימות מסודרות כך שהשירים הישראליים והמזרחיים מופיעים ראשונים, ואחריהם השירים הלועזיים."],
+          title: `${chuppahEntranceSongs.length} שירי כניסה לחופה`,
+          paragraphs: [`${hebrew.length} שירים בעברית ו-${foreign.length} בלועזית. מחפשים גם שיר לשבירת הכוס וסלואו? הרשימות שלהם בהמשך העמוד.`],
           extra: (
             <SongColumns
               cols={[
-                { title: "שירי כניסה לחופה", songs: hebFirst(chuppahEntranceSongs).slice(0, 20) },
-                { title: "שירים לשבירת הכוס", songs: hebFirst(glassBreakingSongs).slice(0, 20) },
-                { title: "שירי סלואו", songs: hebFirst(slowDanceSongs).slice(0, 20) },
+                { title: "כניסה לחופה בעברית", songs: hebrew.slice(0, Math.ceil(hebrew.length / 2)) },
+                { title: "עוד שירים בעברית", songs: hebrew.slice(Math.ceil(hebrew.length / 2)) },
+                { title: "כניסה לחופה בלועזית", songs: foreign },
               ]}
             />
           ),
@@ -60,11 +63,27 @@ export default function ChuppahSongs() {
           ],
         },
         {
+          id: "family",
+          title: "כניסת אחים, הורים וכניסה מיוחדת לחופה",
+          paragraphs: [
+            "לא חייבים להסתפק בשיר אחד. אם גם ההורים, האחים או הילדים צועדים, אפשר לתת להם שיר משלהם, קליל ושמח יותר, ולשמור את השיר המרגש לכניסה שלכם. כך האורחים מרגישים את השינוי ברגע שאתם מופיעים.",
+            "כניסה מיוחדת לחופה יכולה להיות גם שיר קצבי שהאורחים מוחאים בו כפיים, גרסה אקוסטית לשיר שכולם מכירים, או שיר שקשור לסיפור שלכם. מה שחשוב הוא לסכם מראש את סדר הכניסות, ומי נותן את הסימן להחליף שיר.",
+          ],
+        },
+        {
           id: "glass",
           title: "שיר לשבירת הכוס",
           paragraphs: [
             "שבירת הכוס היא הרגע שבו הטקס הופך לחגיגה. ברגע שהכוס נשברת וכולם צועקים מזל טוב, השיר צריך להיכנס מיד ולהרים את כולם. לכן שירי שבירת כוס הם בדרך כלל אנרגטיים יותר משירי הכניסה, ישראליים שמחים או להיטים לועזיים שכולם מכירים.",
           ],
+          extra: (
+            <SongColumns
+              cols={[
+                { title: "שבירת הכוס", songs: hebFirst(glassBreakingSongs).slice(0, 20) },
+                { title: "עוד שירים לשבירת הכוס", songs: hebFirst(glassBreakingSongs).slice(20, 40) },
+              ]}
+            />
+          ),
         },
         {
           id: "after",
@@ -80,6 +99,14 @@ export default function ChuppahSongs() {
           paragraphs: [
             "הסלואו הוא הרגע הכי אינטימי שלכם מול כולם. כדאי לבחור שיר ששניכם אוהבים באמת, ולהחליט מראש כמה מהשיר מנגנים. שלוש דקות של סלואו מול 300 אורחים זה הרבה זמן, ולרוב עדיף לקצר ולהזמין את כולם לרחבה.",
           ],
+          extra: (
+            <SongColumns
+              cols={[
+                { title: "שירי סלואו", songs: hebFirst(slowDanceSongs).slice(0, 20) },
+                { title: "עוד שירי סלואו", songs: hebFirst(slowDanceSongs).slice(20, 40) },
+              ]}
+            />
+          ),
         },
       ]}
       reviews={[reviewById("michal")]}

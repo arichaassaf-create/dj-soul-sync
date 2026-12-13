@@ -28,6 +28,12 @@
   to = "/blog"
   status = 301
 
+# The thin blog post was replaced by a full service page.
+[[redirects]]
+  from = "/blog/dj-center-sharon"
+  to = "/wedding-dj-center"
+  status = 301
+
 # Every known route is prerendered to its own HTML file, which Netlify serves directly.
 # Unknown URLs get the prerendered 404 page with a real 404 status (no more soft 404s).
 # The JS bundle still loads on 404.html, so a route added in code but missing from
