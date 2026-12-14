@@ -2,6 +2,13 @@
   command = "npm run build"
   publish = "dist"
 
+# The netlify.app copy redirects to the real domain (deploy previews use other hostnames and are not affected).
+[[redirects]]
+  from = "https://dj-assaf-aricha.netlify.app/*"
+  to = "https://dj-assaf-aricha.com/:splat"
+  status = 301
+  force = true
+
 # Legacy URLs from the old Wix site that Google still knows. Must stay above the 404 catch-all.
 [[redirects]]
   from = "/wedding-playlist"
@@ -16,6 +23,82 @@
 [[redirects]]
   from = "/inst4gr4m"
   to = "/about"
+  status = 301
+
+# Old Wix pages with a real equivalent (found in the web archive, 2026-12-14). Hebrew paths are listed raw and encoded.
+[[redirects]]
+  from = "/די-גיי-לחתונה"
+  to = "/wedding-dj"
+  status = 301
+
+[[redirects]]
+  from = "/%D7%93%D7%99-%D7%92%D7%99%D7%99-%D7%9C%D7%97%D7%AA%D7%95%D7%A0%D7%94"
+  to = "/wedding-dj"
+  status = 301
+
+[[redirects]]
+  from = "/copy-of-די-ג-יי-לחתונה-במרכז-שפלה-ושרון"
+  to = "/wedding-dj-center"
+  status = 301
+
+[[redirects]]
+  from = "/copy-of-%D7%93%D7%99-%D7%92-%D7%99%D7%99-%D7%9C%D7%97%D7%AA%D7%95%D7%A0%D7%94-%D7%91%D7%9E%D7%A8%D7%9B%D7%96-%D7%A9%D7%A4%D7%9C%D7%94-%D7%95%D7%A9%D7%A8%D7%95%D7%9F"
+  to = "/wedding-dj-center"
+  status = 301
+
+[[redirects]]
+  from = "/single-post/5-טיפים-לבחירת-די-ג-יי-מקצועי-לחתונה"
+  to = "/blog/5-tips-choosing-wedding-dj"
+  status = 301
+
+[[redirects]]
+  from = "/single-post/5-%D7%98%D7%99%D7%A4%D7%99%D7%9D-%D7%9C%D7%91%D7%97%D7%99%D7%A8%D7%AA-%D7%93%D7%99-%D7%92-%D7%99%D7%99-%D7%9E%D7%A7%D7%A6%D7%95%D7%A2%D7%99-%D7%9C%D7%97%D7%AA%D7%95%D7%A0%D7%94"
+  to = "/blog/5-tips-choosing-wedding-dj"
+  status = 301
+
+[[redirects]]
+  from = "/הצהרת-נגישות"
+  to = "/accessibility"
+  status = 301
+
+[[redirects]]
+  from = "/%D7%94%D7%A6%D7%94%D7%A8%D7%AA-%D7%A0%D7%92%D7%99%D7%A9%D7%95%D7%AA"
+  to = "/accessibility"
+  status = 301
+
+[[redirects]]
+  from = "/מדיניות-פרטיות"
+  to = "/privacy"
+  status = 301
+
+[[redirects]]
+  from = "/%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%A4%D7%A8%D7%98%D7%99%D7%95%D7%AA"
+  to = "/privacy"
+  status = 301
+
+[[redirects]]
+  from = "/assaf-aricha-about-me"
+  to = "/about"
+  status = 301
+
+[[redirects]]
+  from = "/assaf-aricha--about-me"
+  to = "/about"
+  status = 301
+
+[[redirects]]
+  from = "/english-site"
+  to = "/en"
+  status = 301
+
+[[redirects]]
+  from = "/blog-assaf-aricha"
+  to = "/blog"
+  status = 301
+
+[[redirects]]
+  from = "/blog-assaf-aricha/*"
+  to = "/blog"
   status = 301
 
 [[redirects]]
