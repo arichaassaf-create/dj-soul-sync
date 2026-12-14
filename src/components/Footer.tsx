@@ -25,9 +25,8 @@ const footerLinks = {
   ],
   services: [
     { href: "/wedding-dj", label: "DJ לחתונה" },
-    { href: "/services#private", label: "מסיבות פרטיות" },
-    { href: "/services#corporate", label: "אירועי חברה" },
-    { href: "/chuppah-songs", label: "שירים לחופה" },
+    { href: "/wedding-dj-center", label: "תקליטן לחתונה במרכז" },
+    { href: "/chuppah-songs", label: "שירי כניסה לחופה" },
     { href: "/corporate-events", label: "DJ לאירועי חברה" },
     { href: "/small-events", label: "די ג'יי לאירוע קטן" },
     { href: "/dj-herzliya-sharon", label: "תקליטן בהרצליה ובשרון" },

@@ -20,6 +20,7 @@ import EnIndex from "./pages/en/EnIndex";
 import ChuppahSongs from "./pages/ChuppahSongs";
 import CorporateEvents from "./pages/CorporateEvents";
 import SmallEvents from "./pages/SmallEvents";
+import WeddingDjCenter from "./pages/WeddingDjCenter";
 import DjHerzliyaSharon from "./pages/DjHerzliyaSharon";
 import EnChuppahSongs from "./pages/en/EnChuppahSongs";
 import EnCorporateEvents from "./pages/en/EnCorporateEvents";
@@ -48,6 +49,7 @@ export interface AppRoute {
 export const routes: AppRoute[] = [
   { path: "/", element: <Index />, sitemap: true, priority: 1.0 },
   { path: "/wedding-dj", element: <WeddingDJ />, sitemap: true, priority: 0.9 },
+  { path: "/wedding-dj-center", element: <WeddingDjCenter />, sitemap: true, priority: 0.9 },
   { path: "/reviews", element: <Reviews />, sitemap: true, priority: 0.8 },
   { path: "/chuppah-songs", element: <ChuppahSongs />, sitemap: true, priority: 0.8 },
   { path: "/corporate-events", element: <CorporateEvents />, sitemap: true, priority: 0.7 },

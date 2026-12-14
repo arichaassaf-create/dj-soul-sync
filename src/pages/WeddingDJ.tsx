@@ -13,10 +13,10 @@ import { MessageCircle, Phone, CheckCircle2 } from "lucide-react";
 import { weddingFaq, faqSchema } from "@/data/faq";
 import { reviewById, coupleVsCrowdQuote, REVIEW_SOURCE_URL } from "@/data/reviews";
 import { chuppahEntranceSongs, glassBreakingSongs, slowDanceSongs } from "@/data/weddingSongs";
-import { SITE_URL, ids, ENTITY, REVIEW_SOURCES, WHATSAPP_URL } from "@/lib/site";
+import { SITE_URL, ids, ENTITY, WEDDING_PRICE, WHATSAPP_URL } from "@/lib/site";
 
-const UPDATED = "2026-09-27";
-const UPDATED_LABEL = "ספטמבר 2026";
+const UPDATED = "2026-12-13";
+const UPDATED_LABEL = "דצמבר 2026";
 
 const toc = [
   { id: "choosing", label: "איך בוחרים DJ לחתונה" },
@@ -63,6 +63,12 @@ export default function WeddingDJ() {
     description:
       "שירות DJ לחתונות הכולל פגישת היכרות, פגישת מוזיקה ובניית פלייליסט אישי, ניהול המוזיקה מהחופה ועד השיר האחרון, וציוד הגברה מקצועי.",
     provider: { "@id": ids.business },
+    offers: {
+      "@type": "AggregateOffer",
+      priceCurrency: "ILS",
+      lowPrice: WEDDING_PRICE.low,
+      highPrice: WEDDING_PRICE.high,
+    },
     areaServed: ENTITY.areaServed.map((name) => ({ "@type": "Place", name })),
     url,
   };
@@ -70,7 +76,7 @@ export default function WeddingDJ() {
   const articleSchema = {
     "@type": "Article",
     "@id": `${url}#article`,
-    headline: "DJ לחתונה: המדריך המלא של DJ אסף אריכא",
+    headline: "DJ לחתונה: איך בוחרים ואיך עובדים עם DJ אסף אריכא",
     author: { "@id": ids.person },
     publisher: { "@id": ids.business },
     dateModified: UPDATED,
@@ -83,8 +89,8 @@ export default function WeddingDJ() {
   return (
     <Layout>
       <SEO
-        title="DJ לחתונה: המדריך המלא | DJ אסף אריכא"
-        description="איך בוחרים DJ לחתונה, איך נראית פגישת המוזיקה, איך בוחרים שיר כניסה לחופה ושבירת כוס, ואיך בונים רחבה לקהל מגוון. מהניסיון של DJ אסף אריכא."
+        title="DJ לחתונה: תקליטן שקורא את הרחבה | DJ אסף אריכא"
+        description="DJ לחתונה שבונה איתכם את המוזיקה בפגישה אישית ומתאים אותה לקהל בזמן אמת. איך זה עובד, איך בוחרים די ג'יי, ביקורות של זוגות ובדיקת זמינות לתאריך."
         canonicalUrl="/wedding-dj"
         modifiedTime={UPDATED}
         breadcrumbs={[{ name: "DJ לחתונה", path: "/wedding-dj" }]}
@@ -103,7 +109,7 @@ export default function WeddingDJ() {
           </nav>
 
           <h1 className="text-4xl md:text-6xl font-heading font-bold mb-6 leading-tight">
-            <span className="text-gradient-gold">DJ לחתונה</span>: המדריך המלא
+            <span className="text-gradient-gold">DJ לחתונה</span> שקורא את הרחבה
           </h1>
           <p className="text-xl text-muted-foreground leading-relaxed mb-4">
             DJ אסף אריכא הוא תקליטן המתמחה בחתונות, שבונה עם כל זוג את המוזיקה בפגישה אישית וקורא את הרחבה בזמן אמת,
@@ -171,7 +177,8 @@ export default function WeddingDJ() {
               ))}
             </ul>
             <p className="text-sm text-muted-foreground mt-6">
-              להרחבה: <Link to="/blog/5-tips-choosing-wedding-dj" className="text-primary hover:underline">5 טיפים לבחירת די ג'יי לחתונה</Link>.
+              להרחבה: <Link to="/blog/5-tips-choosing-wedding-dj" className="text-primary hover:underline">איך לבחור דיג'יי לחתונה, 5 טיפים</Link>. מתחתנים באזור?{" "}
+              <Link to="/wedding-dj-center" className="text-primary hover:underline">תקליטן לחתונה במרכז</Link>.
             </p>
           </section>
 

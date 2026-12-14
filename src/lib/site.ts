@@ -61,6 +61,9 @@ export const ENTITY = {
   ],
 };
 
+/** Wedding price range in ILS, given by Assaf on 2026-12-13. Weddings in Israel only, not travel abroad. */
+export const WEDDING_PRICE = { low: 5000, high: 9000, label: "5,000 עד 9,000 ₪" };
+
 export const WHATSAPP_URL = "https://wa.me/972505567078";
 
 // Public review platforms. Numbers must match the source at the time of writing.
@@ -142,8 +145,8 @@ export function entityGraph() {
         name: "שירותי DJ",
         itemListElement: [
           { "@type": "Offer", itemOffered: { "@type": "Service", name: "DJ לחתונה", url: `${SITE_URL}/wedding-dj` } },
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "DJ למסיבות פרטיות", url: `${SITE_URL}/services#private` } },
-          { "@type": "Offer", itemOffered: { "@type": "Service", name: "DJ לאירועי חברה", url: `${SITE_URL}/services#corporate` } },
+          { "@type": "Offer", itemOffered: { "@type": "Service", name: "DJ למסיבות פרטיות", url: `${SITE_URL}/small-events` } },
+          { "@type": "Offer", itemOffered: { "@type": "Service", name: "DJ לאירועי חברה", url: `${SITE_URL}/corporate-events` } },
           { "@type": "Offer", itemOffered: { "@type": "Service", name: "סדנת DJ פרטית", url: `${SITE_URL}/workshop` } },
         ],
       },

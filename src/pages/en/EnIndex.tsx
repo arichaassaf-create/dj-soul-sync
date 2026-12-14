@@ -38,7 +38,7 @@ const services = [
     image: weddingImage,
     title: "Weddings",
     description: "From the reception to the last dance, an unforgettable musical experience",
-    link: "/en/services#weddings",
+    link: "/en/destination-wedding-dj-israel",
   },
   {
     image: privatePartyImage,
@@ -50,7 +50,7 @@ const services = [
     image: corporateImage,
     title: "Corporate Events",
     description: "Launches, conferences and year-end parties with a professional atmosphere",
-    link: "/en/services#corporate",
+    link: "/en/corporate-event-dj",
   },
 ];
 

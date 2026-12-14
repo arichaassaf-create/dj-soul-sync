@@ -4,6 +4,8 @@ import { EnLayout } from "@/components/EnLayout";
 import { EnCta } from "@/components/EnBlocks";
 import { Calendar } from "lucide-react";
 import { blogPostsEn } from "@/data/blogPostsEn";
+import { blogPosts } from "@/data/blogPosts";
+import { relatedEn } from "@/data/relatedLinks";
 import { heroImages, sectionImages } from "@/data/blogImages";
 import { SITE_URL, ids } from "@/lib/site";
 
@@ -31,7 +33,7 @@ export default function EnBlogPost() {
     <EnLayout>
       <SEO
         lang="en"
-        title={`${post.title} | Blog`}
+        title={post.title}
         description={post.excerpt}
         canonicalUrl={`/en/blog/${post.slug}`}
         article
@@ -39,7 +41,7 @@ export default function EnBlogPost() {
         modifiedTime={post.date}
         alternates={[
           { hrefLang: "en", path: `/en/blog/${post.slug}` },
-          { hrefLang: "he", path: `/blog/${post.slug}` },
+          ...(blogPosts.some((b) => b.slug === post.slug) ? [{ hrefLang: "he", path: `/blog/${post.slug}` }] : []),
         ]}
         breadcrumbs={[
           { name: "English", path: "/en" },
@@ -113,6 +115,17 @@ export default function EnBlogPost() {
                 </h2>
                 <p className="text-foreground/90 leading-relaxed">{post.content.outro}</p>
               </div>
+            )}
+
+            {relatedEn[post.slug] && (
+              <nav aria-label="Keep reading" className="mt-12">
+                <h2 className="text-xl font-heading font-bold mb-4">Keep reading</h2>
+                <ul className="space-y-2">
+                  {relatedEn[post.slug].map((l) => (
+                    <li key={l.path}><Link to={l.path} className="text-primary hover:underline">{l.label}</Link></li>
+                  ))}
+                </ul>
+              </nav>
             )}
 
             <p className="text-sm text-muted-foreground mt-10">

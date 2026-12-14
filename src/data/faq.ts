@@ -1,6 +1,8 @@
 // Wedding FAQ. Every answer is based on existing site copy or on what couples wrote in
 // public reviews (src/data/reviews.ts). Do not add answers that are not true for Assaf's service.
 
+import { WEDDING_PRICE } from "@/lib/site";
+
 export interface FaqItem {
   q: string;
   a: string;
@@ -53,7 +55,11 @@ export const weddingFaq: FaqItem[] = [
   },
   {
     q: "כמה עולה DJ לחתונה?",
-    a: "המחיר תלוי במשך האירוע, במיקום ובציוד הנדרש, ולכן אין מחיר אחד שמתאים לכולם. לקבלת הצעה מדויקת לאירוע שלכם שלחו לי את פרטי החתונה.",
+    a: `המחיר שלי לחתונה הוא בדרך כלל ${WEDDING_PRICE.label}, לפי משך האירוע, המיקום והציוד הנדרש. לקבלת הצעה מדויקת שלחו לי את פרטי החתונה.`,
+  },
+  {
+    q: "מה ההבדל בין DJ, די ג'יי ותקליטן לחתונה?",
+    a: "אין הבדל, אלה שמות שונים לאותו תפקיד. מה שכן משנה הוא איך הוא עובד: האם הוא בונה איתכם את המוזיקה מראש, והאם הוא משנה כיוון לפי מה שקורה ברחבה.",
   },
 ];
 

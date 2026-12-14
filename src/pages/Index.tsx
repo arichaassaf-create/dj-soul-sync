@@ -38,19 +38,19 @@ const services = [
     image: weddingImage,
     title: "חתונות",
     description: "מקבלת הפנים ועד לריקוד האחרון, חוויה מוזיקלית בלתי נשכחת",
-    link: "/services#weddings",
+    link: "/wedding-dj",
   },
   {
     image: privatePartyImage,
     title: "מסיבות פרטיות",
     description: "יום הולדת, חגיגה משפחתית, כל רגע מיוחד",
-    link: "/services#private",
+    link: "/small-events",
   },
   {
     image: corporateImage,
     title: "אירועי חברה",
     description: "השקות, כנסים, אירועי סוף שנה עם אווירה מקצועית",
-    link: "/services#corporate",
+    link: "/corporate-events",
   },
 ];
 

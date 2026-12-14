@@ -7,7 +7,7 @@ import { enIsraelFaq, translatedReview } from "@/data/enContent";
 import { faqSchema } from "@/data/faq";
 import { SITE_URL, ids, ENTITY } from "@/lib/site";
 
-const UPDATED = "2026-10-06";
+const UPDATED = "2026-12-13";
 
 const steps = [
   {
@@ -56,7 +56,7 @@ export default function EnIsraelWedding() {
     <EnLayout>
       <SEO
         lang="en"
-        title="Wedding DJ in Israel for Couples from the US | DJ Assaf Aricha"
+        title="Israeli Wedding DJ for Weddings in Israel | DJ Assaf Aricha"
         description="Living in the US and getting married in Israel? DJ Assaf Aricha plans your music in English over Zoom and gets Israeli and American guests dancing together."
         canonicalUrl="/en/destination-wedding-dj-israel"
         modifiedTime={UPDATED}
@@ -74,16 +74,16 @@ export default function EnIsraelWedding() {
             <span className="text-primary">Wedding DJ in Israel</span>
           </nav>
           <h1 className="text-4xl md:text-6xl font-heading font-bold leading-tight mb-6">
-            <span className="text-gradient-gold">Wedding DJ in Israel</span> for Couples Planning from the US
+            <span className="text-gradient-gold">Israeli Wedding DJ</span> for Your Wedding in Israel
           </h1>
           <p className="text-xl text-muted-foreground leading-relaxed mb-4">
-            You live in the States, the wedding is in Israel, and half the guests are flying in. DJ Assaf Aricha is an
+            You live abroad, the wedding is in Israel, and half the guests are flying in. DJ Assaf Aricha is an
             Israeli wedding DJ who plans the music with you in English, long before you land, and builds a dance floor where
             your Israeli family and your American friends end up dancing together.
           </p>
           <p className="text-sm text-muted-foreground border-t border-border/40 pt-4">
             Written by <Link to="/about" lang="he" className="text-primary hover:underline">Assaf Aricha</Link>, wedding DJ.
-            Updated October 2026.
+            Updated December 2026.
           </p>
         </div>
       </section>
